@@ -1,0 +1,47 @@
+.form-container {
+  width: 550px;
+  background: #51a4c2;
+  padding: 40px;
+  margin: 40px auto;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(17, 0, 0, 0.1);
+  font-family: Arial;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #0d1113;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: rgb(82, 141, 189);
+  color: rgb(6, 17, 23);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgb(69, 134, 187);
+}
+
+.error {
+  color: red;
+  margin: 0 0 10px 0;
+  font-size: 14px;
+}
+
+.success {
+  color: green;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+
+
